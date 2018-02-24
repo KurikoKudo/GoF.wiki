@@ -10,6 +10,8 @@
 
 ![2018-02-24 19 31 16](https://user-images.githubusercontent.com/28553654/36629467-685bc1ec-1999-11e8-955a-b22d3bb49df5.png)
 
+
+
 ＊委譲を利用する方法
 
 Target がインタフェースではなく、抽象クラスとして宣言されている場合やAdapteeクラスがfinalで宣言されている時など, 
