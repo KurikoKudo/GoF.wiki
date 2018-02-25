@@ -5,6 +5,7 @@
 ## 内容
 
 実装の変更が考えられるメソッドに関しては、実装用のクラス階層に委譲するように設計する.
+
 具体的には, 実装クラス（ConcreteImplementerA,B）とその親クラス（Abstraction,拡張が予想されるもの）の間にImplementerを挟むことで,
 親クラスの拡張(RefineAbstraction)に備える.
 
